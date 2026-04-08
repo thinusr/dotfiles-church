@@ -1,0 +1,36 @@
+# @@@  @@@@@@       @@@@@@@   @@@@@@   @@@  @@@  @@@@@@@@  @@@   @@@@@@@@  
+# @@@  @@@@@@@     @@@@@@@@  @@@@@@@@  @@@@ @@@  @@@@@@@@  @@@  @@@@@@@@@  
+# @@!      @@@     !@@       @@!  @@@  @@!@!@@@  @@!       @@!  !@@        
+# !@!      @!@     !@!       !@!  @!@  !@!!@!@!  !@!       !@!  !@!        
+# !!@  @!@!!@      !@!       @!@  !@!  @!@ !!@!  @!!!:!    !!@  !@! @!@!@  
+# !!!  !!@!@!      !!!       !@!  !!!  !@!  !!!  !!!!!:    !!!  !!! !!@!!  
+# !!:      !!:     :!!       !!:  !!!  !!:  !!!  !!:       !!:  :!!   !!:  
+# :!:      :!:     :!:       :!:  !:!  :!:  !:!  :!:       :!:  :!:   !::  
+#  ::  :: ::::      ::: :::  ::::: ::   ::   ::   ::        ::   ::: ::::  
+# :     : : :       :: :: :   : :  :   ::    :    :        :     :: :: :   
+
+#i3wm Configuration File
+#
+# Set Variables:
+# --------------
+#
+set $mod Mod4
+set $alt Mod1
+set $firstmonitor DP-2-1
+set $secondmonitor eDP-1
+#
+# Include Modules:
+#-----------------
+#
+#include /home/thinus/.config/i3/modules/variables.conf
+include /home/thinus/.config/i3/modules/monitors.conf
+include /home/thinus/.config/i3/modules/workspaces.conf
+include /home/thinus/.config/i3/modules/appearance.conf
+include /home/thinus/.config/i3/modules/windows.conf
+include /home/thinus/.config/i3/modules/keybindings.conf
+include /home/thinus/.config/i3/modules/media.conf
+include /home/thinus/.config/i3/modules/system.conf
+include /home/thinus/.config/i3/modules/applications.conf
+include /home/thinus/.config/i3/modules/autostart.conf
+
+
